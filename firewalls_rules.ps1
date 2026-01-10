@@ -8,7 +8,7 @@ New-NetFirewallRule -DisplayName "DNS Queries + Zone Transfers (UDP)" -Direction
 
 New-NetFirewallRule -DisplayName "DNS Queries + Zone Transfers (TCP)" -Direction Inbound -Protocol TCP -RemotePort 53 -Action Allow
 
-New-NetFirewallRule -DisplayName "DNSSEC" -Direction Inbound -Protocol TCP -RemotePort 953 -Action Allow
+New-NetFirewallRule -DisplayName "DNSSEC" -Direction Inbound -Protocol TCP -RemotePort 853 -Action Allow
 
 New-NetFirewallRule -DisplayName "Global Catalog" -Direction Inbound -Protocol TCP -RemotePort 3268 -Action Allow
 
@@ -29,3 +29,4 @@ New-NetFirewallRule -DisplayName "RPC Endpoint Mapper" -Direction Inbound -Proto
 New-NetFirewallRule -DisplayName "SMB / SYSVOl / NetLOGON" -Direction Inbound -Protocol tcp -RemotePort 445 -Action Allow
 
 #New-NetFirewallRule -DisplayName "" -Direction Inbound -Protocol UDP -RemotePort 88 -Action Allow
+
